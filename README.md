@@ -1,12 +1,15 @@
-<h1 align="center">Hi 👋, I'm Andra</h1>
----
-<h1 align="center">Andra Ahmad Syaidin</h1>  
----
-<h3 align="center">Software Engineering Student
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/Andraaaxyz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/Andra Ahmad/)
+<div align="center">
+  
+# Hi I'am Andra
+
+# Andra Ahmad Syaidin
+
+### Software Engineer Student
+
+[![GitHub](https://img.shields.io/badge/GitHub-Andraaaxyz-181717?style=flat\&logo=github)](https://github.com/Andraaaxyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andra20%Ahmadd-blue?logo=linkedin)](https://www.linkedin.com/in/Andra Ahmad/)
 </h3>
----
+</div>  
 # 💫 About Me:
 ---
 👋 Hi, I'm Andra!<br><br>I'm a Software Engineering student who is passionate about programming and web development. I enjoy learning new technologies, exploring different programming languages, and building projects to improve my skills.<br><br>I'm always excited to learn, grow, and collaborate with others!<br><br>About Me :<br><br>🔭 I'm currently working on web development projects<br><br>🤝 I'm looking to collaborate on beginner-friendly projects<br><br>🙌 I'm looking for help with improving my programming skills<br><br>🌱 I'm currently learning Go, Laravel, React, and JavaScript<br><br>💬 Ask me about web development and programming<br><br>⚡ Fun fact: I enjoy turning ideas into real projects!
