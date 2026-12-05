@@ -7,7 +7,7 @@
 ### Software Engineer Student
 
 [![GitHub](https://img.shields.io/badge/GitHub-Andraaaxyz-181717?style=flat\&logo=github)](https://github.com/Andraaaxyz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-andra20%ahmadd-0A66C2?style=flat\&logo=linkedin)](https://www.linkedin.com/in/andra-ahmadd-syaidin/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andra_Ahmad_Syaidin-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andra-ahmadd-syaidin/)
 </h3>
 </div>  
 # 💫 About Me:
