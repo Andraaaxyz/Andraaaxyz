@@ -10,10 +10,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andra_Ahmad_Syaidin-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andra-ahmadd-syaidin/)
 </h3>
 </div>  
+
 ---
 
 ## 💫 About Me:
----
 👋 Hi, I'm Andra!<br><br>I'm a Software Engineering student who is passionate about programming and web development. I enjoy learning new technologies, exploring different programming languages, and building projects to improve my skills.<br><br>I'm always excited to learn, grow, and collaborate with others!<br><br>About Me :<br><br>🔭 I'm currently working on web development projects<br><br>🤝 I'm looking to collaborate on beginner-friendly projects<br><br>🙌 I'm looking for help with improving my programming skills<br><br>🌱 I'm currently learning Go, Laravel, React, and JavaScript<br><br>💬 Ask me about web development and programming<br><br>⚡ Fun fact: I enjoy turning ideas into real projects!
 ---
 # 💻 Tech Stack:
